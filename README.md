@@ -13,7 +13,7 @@ Software engineer and Director of Insights at [Rwazi](https://rwazi.com), based 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [clisense](https://github.com/AgbajeCity/clisense) | Benchmarks Random Forest, XGBoost, Decision Tree and an MLP for flood classification and serves the champion model | Python, scikit-learn, XGBoost, FastAPI |
-| [HealthDrive-Triage-Chatbot](https://github.com/AgbajeCity/HealthDrive-Triage-Chatbot) | Clinical triage chatbot: Llama-3-8B fine-tuned with QLoRA, BLEU 8.71 to 36.55 | Hugging Face, PEFT, Unsloth, Gradio |
+| [HealthDrive-Triage-Chatbot](https://github.com/AgbajeCity/HealthDrive-Triage-Chatbot) | Clinical triage chatbot: Llama-3-8B fine-tuned with QLoRA, BLEU 16.30 to 40.59 on 200 unseen questions | Hugging Face, PEFT, Unsloth, Gradio |
 | [rwazi-sena-marketmosaic-pipeline](https://github.com/AgbajeCity/rwazi-sena-marketmosaic-pipeline) | Pages through the beehiiv list, resumes after failures, retries on rate limits and scores readers for enterprise sales | Python, TypeScript, GitHub Actions |
 | [dengue-api-render](https://github.com/AgbajeCity/dengue-api-render) | Predicts 2024 dengue cases for African countries from 2023 data | scikit-learn, FastAPI |
 | [climate-smart-ag-ml-project](https://github.com/AgbajeCity/climate-smart-ag-ml-project) | Crop yield prediction from farm sensor data; tuned Random Forest reached R-squared 0.91 | scikit-learn, Keras |
